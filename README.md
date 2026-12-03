@@ -1,4 +1,4 @@
-<img width="1600" height="900" alt="dffff" src="https://github.com/user-attachments/assets/93b4c2f9-720f-4608-85ef-d2e5ca775800" /># EXP-5-DFF-TFF
+# EXP-5-DFF-TFF
 # Design and Verification of D Flip-Flop and T Flip-Flop
 ## Aim
 To design and verify a D Flip-Flop and a T Flip-Flop using Verilog HDL, and to observe their behaviour using a testbench and VCD waveform.
